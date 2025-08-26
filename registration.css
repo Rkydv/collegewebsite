@@ -1,0 +1,67 @@
+h2{
+    text-align: center;
+    color: blueviolet;
+}
+#userform{
+    background-color:rgb(195, 209, 255);
+    padding:2px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5pxpx;
+}
+h3{
+    background-color:rgb(119, 147, 240) ;
+}
+#btn{
+    text-align: center;
+}
+
+
+.user{
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+    justify-content: space-between;
+}
+
+.u1{
+width: 25vw;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+}
+.u3{
+    width: 63vw;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+
+
+
+}
+.u2{
+    width: 25vw;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+gap:25px;
+}
+.s{
+    width: 13.16vw;
+}
+body{
+    overflow-x: hidden;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+button{
+    width: 7vw;
+    padding: 10px;
+}
+textarea{
+    width: 90vw;
+}

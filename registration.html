@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="Stylesheet" href="registration.css">
+</head>
+<body>
+    <h2>STUDENT ADMISSION FORM</h2>
+    <form id="userform">
+        <h3>Basic Information</h3>
+        <div class="container">
+        <div class="user">
+            <div class="u1">
+            <label for="usernameF">First Name*</label>
+            <input type="text" id="usernameF" name="userdata">
+        </div>
+        <div class="u1">
+            <label for="usernameM">Middle Name*</label>
+            <input type="text" id="usernameM" name="userdata">
+        </div>
+        <div class="u1">
+            <label for="usernameL">Last Name*</label>
+            <input type="text" id="usernameL" name="userdata">
+        </div>
+            
+        </div>
+        <br>
+        <div id="d2">
+        <div id="d3" class="u1">
+            <label for="userroll">Roll No*</label>
+            <input type="text" id="userroll" name="user">
+        </div>
+        <br>
+        <div id="d3" class="u1"> 
+            <label for="usermail">Email Id*</label>
+            <input type="email" id="usermail" name="userE">
+        </div>
+        <br>
+        <div id="d4" class="u1">
+            <label for="userno">Phone No*</label>
+            <input type="number" id="userno" name="userph">
+        </div>
+        <br>
+        <div id="d5" class="u1">
+            <label for="userid">User Id*</label>
+            <input type="text" id="userid" name="userI">
+        </div>
+        <br>
+        <div id="d6" class="u1">
+            <label for="userpsw">Enter Password*</label>
+            <input type="password" id="userpsw" name="userP">
+        </div>
+        <br>
+        <div id="d7" class="u1">
+            <label for="userpsw2">Re-Enter Password*</label>
+            <input type="password" id="userpsw2" name="userP">
+        </div>
+    </div>
+        <br>
+        <div class="u3">
+            <div class="u2">
+            <label for="userB">Branch*</label>
+          <select name="userbranch" id="userB" class="s">
+            <option value="first">CSE</option>
+            <option value="second">EE</option>
+            <option value="third">Date science</option>
+          </select>
+        </div>
+        <div class="u2">
+          <label for="userY">Year of Studying*</label>
+          <select name="useryear" id="userY" class="s">
+            <option value="first">First</option>
+            <option value="second">Second</option>
+            <option value="third">Third</option>
+          </select>
+        </div>
+        </div>
+
+
+        <h3>Personal Information</h3>
+        <div class="user" style="width:80vw;">
+            <Div class="u1">
+                <label for="userF">Father Name</label>
+                <input type="text" id="userF" name="userfn"> 
+            </Div>
+            <div class="u1">
+                <label for="fno">Contact No*</label>
+                <input type="number" id="fno" name="userfno"> 
+            </div>
+        </div>
+        <br>
+        <div class="user" style="width:80vw;">
+            <div class="u1">  
+                <label for="userM">Mother Name</label>
+                <input type="text" id="userM" name="usermn"> 
+            </div>  
+            <div class="u1">
+                <label for="Mno">Contact No*</label>
+                <input type="number" id="Mno" name="userMno"> 
+            </div>
+        </div>
+        <br>
+        <div class="user" style="width:80vw;">
+            <div class="u1" >
+            <label for="userdob">Date of Birth*</label>
+            <input style="width: 12.5vw;" type="date" id="userdob" name="userdobb">
+        </div>
+        <div class="u1">
+            <label for="useradhr">Adhar No*</label>
+            <input type="number" id="useradhr" name="userAd">
+        </div>
+
+        </div>
+        
+        <h3>Address</h3>
+        <div class="u1">
+            <label for="userAdrs">Address1*</label>
+            <textarea id="userAdrs" ></textarea>
+
+        </div>
+        <br>
+        <div>
+            <label for="userAdrs2">Address2*</label>
+            <textarea id="userAdrs2"></textarea>
+
+        </div>
+        <br>
+        <div id="btn">
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </div>
+    </div>
+
+        
+    </form>
+</body>
+</html>

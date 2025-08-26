@@ -1,0 +1,121 @@
+
+.head{
+    text-align: center;
+    color: rgb(0, 140, 255);
+   
+    font-size: 60px;
+}
+.clg{
+    width:65% ;
+    height:150px;
+}
+.link{
+   
+    display: flex;align-items: center;
+    width: 100%;
+    flex-direction:row;
+    
+    height:5px;
+    gap:50px;
+    font-size:25px;
+    background-color:lightblue;
+    text-decoration:none;
+    
+    
+}
+.u1{
+    height: 37px;
+    background-color:lightblue;
+}
+
+
+.imgs{
+    display:flex;
+
+    flex-wrap: wrap;
+    gap:3rem;
+}
+.im{
+    display: block;
+    margin-top: 5px;
+}
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h3{
+    font-family:Arial, Helvetica, sans-serif
+}
+h4{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#dep1,#dep2,#dep3,#dep4,#dep5{
+    
+    
+}
+.depart{
+    display: flex;
+    gap:3rem ;
+    flex-wrap: wrap;
+}
+.anp{
+    display: flex;
+    flex-direction: column;
+    word-wrap: normal;
+    gap: 2px;
+    
+}
+.hd{
+    text-align: center;
+}
+.bd{
+    border: 1px black solid;
+    margin: 2px;
+}
+.cmp{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo{
+    
+    align-items: center;
+}
+.dep{
+
+    margin:0 10px;
+    padding: 2px;
+    height: 274px;
+    width:280px ;
+    border: 1px black solid;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+
+   
+    
+}
+
+.btn{
+    font-size: medium;
+    color:blue;
+
+}
+.di{
+   
+}
+.im{
+    border: 1px black solid;
+    height: 280px;
+    width:290;
+
+}
+pre{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+.link{
+    border: 2px black solid;
+    height: 45px;
+}
